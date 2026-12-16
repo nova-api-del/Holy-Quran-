@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T05:46:54.325674+00:00",
+  "checked_at_utc": "2026-12-16T03:59:07.137431+00:00",
   "check": "youtube_oauth_secret_fingerprint_diagnostics",
   "secrets": {
     "YOUTUBE_CLIENT_ID": {
@@ -30,7 +30,7 @@
     "Fingerprint baseline recorded. The upload process will compare these fingerprints and perform the actual OAuth refresh using the same environment values."
   ],
   "upload_process": {
-    "checked_at_utc": "2026-12-15T06:03:05Z",
+    "checked_at_utc": "2026-12-16T04:26:38Z",
     "secrets": {
       "YOUTUBE_CLIENT_ID": {
         "present": true,
