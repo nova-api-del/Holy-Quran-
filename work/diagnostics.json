@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T21:09:30.164407+00:00",
+  "checked_at_utc": "2026-12-28T19:31:20.175929+00:00",
   "check": "youtube_oauth_secret_fingerprint_diagnostics",
   "secrets": {
     "YOUTUBE_CLIENT_ID": {
